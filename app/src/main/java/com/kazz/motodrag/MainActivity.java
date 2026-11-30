@@ -1547,4 +1547,9 @@ public class MainActivity extends Activity {
                 float hpX = pX + s * 0.1f, hpY = pY - 0.05f, hpZ = pZ;
                 float kX = (hpX + fX) * 0.5f + s * 0.05f, kY = (hpY + fY) * 0.5f + (s > 0 ? 0.12f * sw : 0f);
                 float kZ = (hpZ + fZ) * 0.5f + lf(0.05f, sport ? 0.2f : 0.16f, sit);
-                if (!fpv) LC(h
+                        float kZ = (hpZ + fZ) * 0.5f + 1f * 0.05f 
+        } // <-- Tambahan 1: Nutup 'for' (baris 1540)
+    } // <-- Tambahan 2: Nutup method 'addRider' (baris 1523)
+
+} // <-- Tambahan 3: Nutup class GameView
+} // <-- Tambahan 4: Nutup class MainActivity
