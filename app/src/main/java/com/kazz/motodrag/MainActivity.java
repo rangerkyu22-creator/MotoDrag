@@ -1187,7 +1187,7 @@ public class MainActivity extends Activity {
                 if (i == 0) path.moveTo(sx, sy); else path.lineTo(sx, sy);
             }
             path.close();
-            fil(col);
+            fill(col);
             c.drawPath(path, p);
         }
 
@@ -1546,10 +1546,9 @@ public class MainActivity extends Activity {
                 fY += s > 0 ? 0.85f * sw : 0.08f * sw;
                 float hpX = pX + s * 0.1f, hpY = pY - 0.05f, hpZ = pZ;
                 float kX = (hpX + fX) * 0.5f + s * 0.05f, kY = (hpY + fY) * 0.5f + (s > 0 ? 0.12f * sw : 0f);
-                float kZ = (hpZ + fZ) * 0.5f + lf(0.05f, sport ? 0.2f : 0.16f, sit);
+            
                         float kZ = (hpZ + fZ) * 0.5f + 1f * 0.05f; 
-        } // <-- Tambahan 1: Nutup 'for' (baris 1540)
-    } // <-- Tambahan 2: Nutup method 'addRider' (baris 1523)
-
-} // <-- Tambahan 3: Nutup class GameView
-} // <-- Tambahan 4: Nutup class MainActivity
+        } 
+    } 
+} 
+} 
